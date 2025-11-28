@@ -1,0 +1,30 @@
+Algorithm SentenceStatistics
+    Declare ch as character
+    Declare length ← 0
+    Declare words ← 1
+    Declare vowels ← 0
+
+    Write("Enter a sentence ending with a point:")
+    Read(ch)
+
+    WHILE (ch <> '.') DO
+
+        length ← length + 1
+
+        IF (ch = ' ') THEN
+            words ← words + 1
+        END_IF
+
+        IF (ch = 'a' OR ch = 'e' OR ch = 'i' OR ch = 'o' OR ch = 'u'
+            OR ch = 'A' OR ch = 'E' OR ch = 'I' OR ch = 'O' OR ch = 'U') THEN
+            vowels ← vowels + 1
+        END_IF
+
+        Read(ch)
+    END_WHILE
+
+    Write("Length = ", length)
+    Write("Words = ", words)
+    Write("Vowels = ", vowels)
+
+End_Algorithm
